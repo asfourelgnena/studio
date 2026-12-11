@@ -121,11 +121,16 @@ footer .fm{font-family:'Amiri',serif;font-size:1.15rem;color:var(--gold2);font-w
 footer .ft{font-size:.72rem;letter-spacing:.28em;color:var(--gold-dim);direction:ltr;margin-top:4px}
 footer .cp{color:var(--muted);font-size:.82rem;margin-top:14px}
 
+footer .fl{margin-top:12px;display:flex;flex-wrap:wrap;gap:20px;justify-content:center;font-size:.85rem;font-weight:700}
+footer .fl a{color:var(--gold2)}
+footer .fl a:hover{color:var(--cream)}
+
 @media(max-width:699px){
   .links a:not(.pill){display:none}
   .hero{padding-top:26px}
   section.wrap{padding-top:44px}
 }
+@media(max-width:699px){.links a.navsvc{display:inline}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -139,6 +144,7 @@ footer .cp{color:var(--muted);font-size:.82rem;margin-top:14px}
       <span class="bs">ASFOUR STUDIO</span>
     </a>
     <nav class="links">
+      <a class="navsvc" href="services.html">الخدمات</a>
       <a href="#brands">البراندات</a>
       <a href="#about">عن الاستوديو</a>
       <a class="pill" href="#contact">تواصل</a>
@@ -154,6 +160,7 @@ footer .cp{color:var(--muted);font-size:.82rem;margin-top:14px}
     <p class="sub">حكايات تُصنع إطارًا بعد إطار. أربع قنوات عربية وإنجليزية في المال والرياضة والحكايات، وكل قناة ليها موقعها.</p>
     <div class="cta">
       <a class="btn" href="#brands">شوف البراندات</a>
+      <a class="btn ghost" href="services.html">خدماتنا وأسعارنا</a>
       <a class="btn ghost" href="#contact">تواصل معنا</a>
     </div>
   </section>
@@ -233,6 +240,12 @@ footer .cp{color:var(--muted);font-size:.82rem;margin-top:14px}
 <footer>
   <div class="fm">ستوديو عصفور</div>
   <div class="ft">CRAFTING STORIES. FRAME BY FRAME.</div>
+  <div class="fl">
+    <a href="services.html">الخدمات</a>
+    <a href="#brands">البراندات</a>
+    <a href="#about">عن الاستوديو</a>
+    <a href="mailto:asfourelgnena@proton.me">تواصل</a>
+  </div>
   <div class="cp">© ٢٠٢٦ ستوديو عصفور. كل الحقوق محفوظة.</div>
 </footer>
 </body>
